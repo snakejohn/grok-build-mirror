@@ -1,48 +1,48 @@
 {
   "channel": "stable",
-  "version": "1.0.112",
-  "fetched_at": "2026-12-13T04:22:24Z",
+  "version": "1.0.116",
+  "fetched_at": "2026-12-18T21:57:37Z",
   "source": "https://storage.googleapis.com/grok-build-public-artifacts/cli",
   "files": [
     {
       "platform": "windows-x86_64",
-      "filename": "grok-1.0.112-windows-x86_64.exe",
-      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-windows-x86_64.exe",
-      "size": 191944336,
-      "sha256": "9cd389579967435c9275ce39557fdd8d90bb297cc80e994468b01b5b3f0acb3f",
-      "md5": "348610d0c4adcf9872936955a5020228"
+      "filename": "grok-1.0.116-windows-x86_64.exe",
+      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-windows-x86_64.exe",
+      "size": 196649616,
+      "sha256": "e99f48bc783ee5e0e1f07bb8be2b2501b95f51a877d8b62f21669f4a05940310",
+      "md5": "f2fe53db4c47e768b11542f8d8f3adcf"
     },
     {
       "platform": "linux-x86_64",
-      "filename": "grok-1.0.112-linux-x86_64",
-      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-linux-x86_64",
-      "size": 213046504,
-      "sha256": "ceafd11e39f97a608b7ff467bc7830a4f2102ae5ca2465445f032c12e2233145",
-      "md5": "2487c02a1481a99a293b096209f247a0"
+      "filename": "grok-1.0.116-linux-x86_64",
+      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-linux-x86_64",
+      "size": 217900104,
+      "sha256": "96b7d436d7405eb8b4da5ad5fd9f97c900b8d63175682aa41db119a5ec1c29c0",
+      "md5": "535bbb33cf7544c0e6a6ea5b8d1e6176"
     },
     {
       "platform": "linux-aarch64",
-      "filename": "grok-1.0.112-linux-aarch64",
-      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-linux-aarch64",
-      "size": 181980320,
-      "sha256": "9c6df4f65f27989298260b52bc206404472b2b878b803cf094115fbac07b9d27",
-      "md5": "b9c6ff6400bd557cf0dbf3fbb35999c6"
+      "filename": "grok-1.0.116-linux-aarch64",
+      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-linux-aarch64",
+      "size": 186134128,
+      "sha256": "a6ca2d0d93579b4f035037e791e0c2079929a4c905ce61a6fe037ce82636f07c",
+      "md5": "0fbba6118dcdb2418241a3d74f33dbcc"
     },
     {
       "platform": "macos-x86_64",
-      "filename": "grok-1.0.112-macos-x86_64",
-      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-macos-x86_64",
-      "size": 205465472,
-      "sha256": "7216ae4fbdde3ed0aac383c7857e672d4b2e1e2425b1b41038967cfe5b45d75b",
-      "md5": "fd4d2fda824bac1b9b6d9a077bfe16ec"
+      "filename": "grok-1.0.116-macos-x86_64",
+      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-macos-x86_64",
+      "size": 210096560,
+      "sha256": "c45c677101be90cc6880560342a3bd8de07d7b4672ca94e06f07e08665d8c946",
+      "md5": "27961d40b630c94d1a77db93e4b99be8"
     },
     {
       "platform": "macos-aarch64",
-      "filename": "grok-1.0.112-macos-aarch64",
-      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.112-macos-aarch64",
-      "size": 193596768,
-      "sha256": "ac589c5944722f099731e54e6e8ed13964c87a84440efc97fe7a73105c04dbd0",
-      "md5": "1db2e86bcf242696df13b4eecd941909"
+      "filename": "grok-1.0.116-macos-aarch64",
+      "source_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/grok-1.0.116-macos-aarch64",
+      "size": 198066672,
+      "sha256": "f9a61bb280d4f9995055986ff31d7f802fd4877d65fd4082e12a98c87d6e080f",
+      "md5": "e1d719d4045660e8e06ebc2d4591b96a"
     }
   ]
 }
